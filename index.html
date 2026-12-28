@@ -814,6 +814,64 @@
         font-size: 28px;
       }
     }
+  /* ===== GUMROAD $29 CHECKOUT (OG-319, live) ===== */
+    .hero-actions { align-items: flex-start; }
+    .gumroad-cta-wrap { display: inline-flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+    .btn-gumroad {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      background: #D97706; color: #FFFFFF; font-weight: 700; font-size: 14.5px;
+      padding: 12px 20px; border-radius: 4px; text-decoration: none; border: 1px solid #D97706;
+      cursor: pointer; font-family: var(--sans); line-height: 1.3; text-align: center;
+    }
+    .btn-gumroad:hover { background: #B45309; border-color: #B45309; }
+    .btn-gumroad .cart { width: 16px; height: 16px; flex: none; }
+    .price-pill {
+      display: inline-block; font-family: var(--mono); font-size: 11.5px; font-weight: 600;
+      letter-spacing: 0.02em; padding: 3px 9px; border-radius: 999px; white-space: nowrap;
+    }
+    .price-pill.on-dark { color: #FCD9A6; border: 1px dashed #D97706; background: rgba(217,119,6,0.12); }
+    .price-pill.on-light { color: #B45309; border: 1px dashed #D97706; background: #FEF3C7; }
+    .gate1-panel {
+      background: var(--slate-deep); color: #E2E8F0; border: 1px solid var(--slate-border);
+      border-left: 4px solid #D97706; border-radius: 6px; padding: 28px 30px; margin-bottom: 32px;
+      display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 28px; align-items: center;
+    }
+    .framing-line { font-size: 13.5px; line-height: 1.55; margin: 12px 0 0; }
+    .framing-line.card { color: #E2E8F0; border-left: 3px solid #0D9488; padding-left: 12px; }
+    .framing-line.modal { color: #334155; border-left: 3px solid #0D9488; padding-left: 10px; margin-top: 14px; font-size: 12.5px; }
+    .price-pill { font-size: 13px; font-weight: 700; }
+    .gate1-kicker { font-family: var(--mono); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; color: #F59E0B; text-transform: uppercase; margin-bottom: 10px; }
+    .gate1-panel h3 { color: #FFFFFF; font-size: 24px; line-height: 1.25; margin: 0 0 10px; }
+    .gate1-panel p { color: #CBD5E1; font-size: 15px; line-height: 1.6; margin: 0 0 12px; }
+    .gate1-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    .gate1-list li { position: relative; padding-left: 22px; font-size: 14.5px; color: #E2E8F0; line-height: 1.45; }
+    .gate1-list li::before { content: ""; position: absolute; left: 0; top: 7px; width: 10px; height: 10px; border-radius: 2px; background: #0D9488; }
+    .gate1-cover { width: 100%; height: auto; display: block; border-radius: 6px; border: 1px solid var(--slate-border); }
+    .gate1-right { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+    @media (max-width: 960px) { .gate1-panel { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) {
+      .gumroad-cta-wrap { width: 100%; }
+      .btn-gumroad { width: 100%; }
+      .gate1-panel { padding: 22px 18px; }
+    }
+
+    .gate1-panel.gate1-signoff { display: flex; flex-direction: column; gap: 22px; align-items: stretch; }
+    .gate1-top { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; align-items: center; }
+    .register-preview { margin: 0; background: #0B1622; border: 1px solid var(--slate-border); border-radius: 6px; padding: 14px 14px 12px; }
+    .register-preview figcaption { font-family: var(--mono); font-size: 12.5px; letter-spacing: 0.04em; color: #CBD5E1; margin: 0 2px 10px; }
+    .register-preview figcaption strong { color: #F59E0B; font-weight: 700; }
+    .register-preview img { width: 100%; height: auto; display: block; border-radius: 4px; }
+    .gate1-buy { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .btn-gumroad-lg { font-size: 16px; padding: 15px 26px; }
+    .gate1-buy-note { font-size: 13px; color: #94A3B8; }
+    @media (max-width: 960px) { .gate1-top { grid-template-columns: 1fr; } }
+    
+    /* Keep the approved orange button styling (Gumroad's overlay stylesheet restyles a.gumroad-button) */
+    a.btn-gumroad.gumroad-button { background: #D97706 !important; background-color: #D97706 !important; color: #FFFFFF !important; border: 1px solid #D97706 !important; font-family: var(--sans) !important; font-weight: 700; font-size: 14.5px; padding: 12px 20px; border-radius: 4px; box-shadow: none !important; transform: none !important; }
+    a.btn-gumroad.btn-gumroad-lg.gumroad-button { font-size: 16px; padding: 15px 26px; }
+    a.btn-gumroad.gumroad-button:hover, a.btn-gumroad.gumroad-button:active { background: #B45309 !important; background-color: #B45309 !important; border-color: #B45309 !important; color: #FFFFFF !important; box-shadow: none !important; transform: none !important; }
+    a.btn-gumroad.gumroad-button .logo-full { display: none !important; }
+    @media (max-width: 640px) { a.btn-gumroad.gumroad-button { width: 100%; } }
   </style>
 </head>
 <body>
@@ -844,6 +902,13 @@
           <p class="hero-lead">Primary-source fiber and broadband inventory data and audit-gap analysis for internet service providers.</p>
           <p class="hero-note">FiberLedger SI is an independent research publication—not inventory-tracking software or a vendor tool. Every figure we publish traces directly to federal audit reports, eCFR Title 2, or official NTIA guidance.</p>
           <div class="hero-actions">
+            <span class="gumroad-cta-wrap">
+<a class="btn-gumroad gumroad-button" href="https://agriconvergenceai.gumroad.com/l/bead-inventory-audit-gap?wanted=true"><svg class="cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<circle cx="9" cy="20" r="1.4"/>
+<circle cx="18" cy="20" r="1.4"/>
+<path d="M2 3h3l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.2L21 7H6"/>
+</svg>Get the Briefing + 2 CFR 200.313 Workbook — $29</a>
+</span>
             <a class="btn-primary" href="https://x.com/fiberledgerai" target="_blank" rel="noopener noreferrer">Follow @fiberledgerai on X &rarr;</a>
             <a class="btn-secondary" href="mailto:hello@fiberledger.si">hello@fiberledger.si</a>
           </div>
@@ -974,6 +1039,38 @@
         <h2>Concise intelligence built for working ISP operators.</h2>
         <p class="section-intro">Everything published under FiberLedger SI is structured so owners, network leads, and grant administrators can verify every citation against the original federal filing.</p>
 
+        <!-- Gate 1: The Fiber Inventory Audit Gap — $29 Gumroad checkout (OG-319) -->
+        <div class="gate1-panel gate1-signoff" id="gate1-briefing">
+          <div class="gate1-top">
+            <div>
+              <div class="gate1-kicker">Gate 1 &middot; BEAD Audit-Gap Briefing + Workbook</div>
+              <h3>The Fiber Inventory Audit Gap</h3>
+              <p>9-page federal audit briefing (PDF) plus the companion 4-tab 2 CFR 200.313 audit-readiness workbook (.xlsx), built from Commerce OIG-14-023-A, OIG-16-012-A, and eCFR 2 CFR 200.313.</p>
+              <ul class="gate1-list">
+                <li>9-page PDF briefing: published federal findings and software documentation gaps</li>
+                <li>4-tab Excel workbook: Executive Dashboard, Property Register, Biennial Reconciliation Tracker, Software Control Audit</li>
+                <li>Published by Andessa Legacy Holdings LLC</li>
+              </ul>
+              <p class="framing-line card">Built to save your team hours of spreadsheet setup before a BEAD property review — at less than 15 minutes of a typical federal compliance consultant's $132/hr rate (informational reference tool, not legal or CPA advice).</p>
+            </div>
+            <div class="gate1-right">
+              <img class="gate1-cover" src="assets/fiberledger-si-gumroad-cover.png" alt="FiberLedger SI Gate 1 briefing cover" width="1280" height="720">
+            </div>
+          </div>
+          <figure class="register-preview">
+            <figcaption>Inside the workbook &middot; <strong>2CFR200_313_Property_Register</strong> tab (example rows shown)</figcaption>
+            <img src="assets/2cfr200-313-register-preview.png" alt="Real screenshot of the 2CFR200_313_Property_Register tab from the FiberLedger SI audit-readiness workbook" width="5563" height="1329">
+          </figure>
+          <div class="gate1-buy">
+            <a class="btn-gumroad btn-gumroad-lg gumroad-button" href="https://agriconvergenceai.gumroad.com/l/bead-inventory-audit-gap?wanted=true"><svg class="cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<circle cx="9" cy="20" r="1.4"/>
+<circle cx="18" cy="20" r="1.4"/>
+<path d="M2 3h3l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.2L21 7H6"/>
+</svg>Get the Briefing + 2 CFR 200.313 Workbook — $29</a>
+            <span class="gate1-buy-note">One-time purchase &middot; instant digital download &middot; published by Andessa Legacy Holdings LLC</span>
+          </div>
+        </div>
+
         <div class="publish-grid">
           <div class="publish-card">
             <div class="publish-num">BRIEF 01</div>
@@ -1026,5 +1123,18 @@
       </p>
     </div>
   </footer>
+  <!-- Let Gumroad's script open its checkout overlay on click; the href keeps ?wanted=true so the link still goes straight to the $29 checkout if JavaScript is unavailable. -->
+  <script>
+    (function () {
+      var links = document.querySelectorAll('a.gumroad-button');
+      for (var i = 0; i < links.length; i++) {
+        try {
+          var u = new URL(links[i].getAttribute('href'), window.location.href);
+          if (u.searchParams.get('wanted') === 'true') { u.searchParams.delete('wanted'); links[i].setAttribute('href', u.toString()); }
+        } catch (e) {}
+      }
+    })();
+  </script>
+  <script src="https://gumroad.com/js/gumroad.js"></script>
 </body>
 </html>
