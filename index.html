@@ -903,7 +903,7 @@
           <p class="hero-note">FiberLedger SI is an independent research publication—not inventory-tracking software or a vendor tool. Every figure we publish traces directly to federal audit reports, eCFR Title 2, or official NTIA guidance.</p>
           <div class="hero-actions">
             <span class="gumroad-cta-wrap">
-<a class="btn-gumroad gumroad-button" href="https://agriconvergenceai.gumroad.com/l/bead-inventory-audit-gap?wanted=true"><svg class="cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<a class="btn-gumroad gumroad-button" href="https://checkout.fiberledger.si/l/bead-inventory-audit-gap?wanted=true"><svg class="cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <circle cx="9" cy="20" r="1.4"/>
 <circle cx="18" cy="20" r="1.4"/>
 <path d="M2 3h3l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.2L21 7H6"/>
@@ -1062,7 +1062,7 @@
             <img src="assets/2cfr200-313-register-preview.png" alt="Real screenshot of the 2CFR200_313_Property_Register tab from the FiberLedger SI audit-readiness workbook" width="5563" height="1329">
           </figure>
           <div class="gate1-buy">
-            <a class="btn-gumroad btn-gumroad-lg gumroad-button" href="https://agriconvergenceai.gumroad.com/l/bead-inventory-audit-gap?wanted=true"><svg class="cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <a class="btn-gumroad btn-gumroad-lg gumroad-button" href="https://checkout.fiberledger.si/l/bead-inventory-audit-gap?wanted=true"><svg class="cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
 <circle cx="9" cy="20" r="1.4"/>
 <circle cx="18" cy="20" r="1.4"/>
 <path d="M2 3h3l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.2L21 7H6"/>
@@ -1123,14 +1123,14 @@
       </p>
     </div>
   </footer>
-  <!-- Let Gumroad's script open its checkout overlay on click; the href keeps ?wanted=true so the link still goes straight to the $29 checkout if JavaScript is unavailable. -->
+  <!-- Buy buttons link to the branded checkout domain (checkout.fiberledger.si). Gumroad's overlay script only intercepts gumroad.com / gum.co links, so ?wanted=true is kept and each click goes straight to the $29 checkout. -->
   <script>
     (function () {
       var links = document.querySelectorAll('a.gumroad-button');
       for (var i = 0; i < links.length; i++) {
         try {
           var u = new URL(links[i].getAttribute('href'), window.location.href);
-          if (u.searchParams.get('wanted') === 'true') { u.searchParams.delete('wanted'); links[i].setAttribute('href', u.toString()); }
+          if (/(^|\.)gumroad\.com$|(^|\.)gum\.co$/.test(u.hostname) && u.searchParams.get('wanted') === 'true') { u.searchParams.delete('wanted'); links[i].setAttribute('href', u.toString()); }
         } catch (e) {}
       }
     })();
