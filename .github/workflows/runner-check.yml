@@ -3,7 +3,11 @@ on:
   push:
     branches: [main]
 jobs:
-  ping:
+  ping-latest:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "runner assigned"
+      - run: echo "ubuntu-latest assigned"
+  ping-2204:
+    runs-on: ubuntu-22.04
+    steps:
+      - run: echo "ubuntu-22.04 assigned"
